@@ -1,0 +1,270 @@
+.navbar-brand img {
+    width: 130px;
+}
+
+.collapse ul li a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-link {
+    position: relative;
+    left: 170px;
+}
+
+.btn-outline-success {
+    margin: 2px;
+}
+
+.card {
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+
+.row img {
+    border-radius: 8px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 120px 100px 343px 289px;
+    grid-template-rows: 100px 100px 80px;
+}
+
+.container img {
+    border-radius: 10px;
+}
+
+.item {
+    height: 50px;
+    width: 50px;
+}
+
+.item-1 {
+    height: 567px;
+    width: 535px;
+}
+
+.item-2 {
+    grid-column-start: 4;
+    height: 255px;
+    width: 536px;
+}
+
+.item-3 {
+    grid-column-start: 4;
+    grid-row-start: 4;
+    height: 287px;
+    width: 247px;
+}
+
+.item-4 {
+    grid-column-start: 5;
+    grid-row-start: 4;
+    height: 287px;
+    width: 247px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn button {
+    border: none;
+    padding: 5px;
+    width: 80px;
+    font-weight: bold;
+    border-radius: 30px;
+}
+
+.btn {
+    background-color: rgb(237, 237, 237);
+}
+
+.container2 {
+    gap: 70px;
+    display: grid;
+    grid-template-columns: 145px 147px 147px 147px;
+    grid-template-rows: 100px 100px 100px;
+    justify-content: space-around;
+}
+.item-10 {
+    grid-row: 2 / 4;
+    height: 320px;
+    width: 234px;
+}
+
+.item-20 {
+    grid-row: 2;
+    height: 250px;
+    width: 234px;
+    position: relative;
+    bottom: 88px;
+}
+
+.item-30 {
+    grid-row: 3;
+    height: 250px;
+    width: 234px;
+    position: relative;
+    top: 13px;
+}
+
+.item-40 {
+    grid-row: 2;
+    height: 396px;
+    width: 234px;
+    position: relative;
+    bottom: 35px;
+}
+
+.item-50 {
+    grid-row: 2;
+    height: 250px;
+    width: 234px;
+    position: relative;
+    bottom: 88px;
+}
+
+.item-60 {
+    grid-row: 3;
+    grid-column: 4;
+    height: 250px;
+    width: 234px;
+    position: relative;
+    top: 13px;
+
+}
+
+.item-70 {
+    grid-row: 2 / 4;
+   height: 320px;
+    width: 234px;
+
+}
+
+
+
+
+
+
+
+ body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f8f8f8;
+  }
+
+  footer {
+    background-color: #f4f4f4;
+    padding: 60px 8%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 50px;
+    margin-top: 25vh;
+  }
+
+  .footer-column {
+    flex: 1 1 150px;
+  }
+
+  .footer-column h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    color: #111;
+  }
+
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .footer-column ul li {
+    margin-bottom: 4px;
+  }
+
+  .footer-column ul li a {
+    text-decoration: none;
+    color: #111;
+    font-size: 13px;
+    transition: color 0.3s;
+  }
+
+  .footer-column ul li a:hover {
+    color: #666;
+  }
+
+  /* Newsletter */
+  .newsletter {
+    max-width: 400px;
+  }
+
+  .newsletter p {
+    color: #333;
+    font-size: 13px;
+    line-height: 1.6;
+    width: 450px;
+  }
+
+  .newsletter form {
+    margin-top: 25px;
+  }
+
+  .newsletter input[type="email"],
+  .newsletter input[type="text"] {
+    width: 90%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    border-right: none;
+    outline: none;
+    font-size: 15px;
+  }
+
+  .newsletter button {
+    float: right;
+    border-radius: 10px;
+    width: 30%;
+    padding: 12px;
+    border: none;
+    background-color: #111;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+
+  .newsletter button:hover {
+    background-color: #333;
+  }
+
+  @media (max-width: 900px) {
+    footer {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .newsletter {
+      width: 100%;
+    }
+
+    .newsletter input,
+    .newsletter button {
+      width: 100%;
+      border-radius: 0;
+    }
+
+    .newsletter form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
